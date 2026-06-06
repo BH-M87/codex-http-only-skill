@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fix Codex WebSocket Reconnect"
+  short_description: "Diagnose repeated Codex reconnects and switch to HTTP"
+  default_prompt: "Use $fixing-codex-websocket-reconnect to diagnose repeated Codex reconnects and configure HTTP-only transport."
